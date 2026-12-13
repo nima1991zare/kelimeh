@@ -1,0 +1,32 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/StreamingAssets/aa*
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+.DS_Store
+Thumbs.db
+
+# The domain test harness is a real project and IS committed.
+!Tools/DomainTests/*.csproj
+Tools/DomainTests/bin/
+Tools/DomainTests/obj/
+
+# Never commit signing material.
+*.keystore
+*.jks
+keystore.properties
+fastlane/report.xml

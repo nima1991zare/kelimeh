@@ -1,0 +1,29 @@
+name: Domain tests
+
+# The domain engine is pure C# with no Unity dependency, so it is tested on
+# every push in about ten seconds — no Unity licence, no editor install, no
+# self-hosted runner. The Unity build is a separate, slower workflow.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  domain:
+    name: Puzzle engine
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      # LangVersion is pinned to 9.0 in the csproj, so this step also proves
+      # the sources stay inside the C# subset Unity 2022.3 can compile.
+      - name: Build (warnings are errors)
+        run: dotnet build Tools/DomainTests/Kelimeh.DomainTests.csproj --configuration Release
+
+      - name: Run test suite
+        run: dotnet run --project Tools/DomainTests/Kelimeh.DomainTests.csproj --configuration Release --no-build

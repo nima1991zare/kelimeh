@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Compiles the *same* source files Unity compiles, with LangVersion pinned to
+    the C# 9 level Unity 2022.3 supports. This turns `dotnet run` into a real
+    compatibility gate: any C# 10+ syntax that would fail inside Unity fails
+    here first, on a machine that does not need the editor installed.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>Kelimeh.DomainTests</AssemblyName>
+    <RootNamespace>Kelimeh.DomainTests</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Assets\_Project\Scripts\Domain\**\*.cs" />
+    <Compile Include="*.cs" />
+  </ItemGroup>
+
+  <!-- The shipped word lists, so tests exercise the real data, not a fixture. -->
+  <ItemGroup>
+    <None Include="..\..\Assets\_Project\StreamingAssets\Lexicon\*.tsv"
+          CopyToOutputDirectory="PreserveNewest"
+          LinkBase="Lexicon" />
+  </ItemGroup>
+
+</Project>
