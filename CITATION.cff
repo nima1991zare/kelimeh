@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "kelimeh"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/kelimeh"
+url: "https://nimabuild.podu.dev/"
+abstract: "Persian word-game suite in Unity: Wordle, Spelling Bee, Connections, Letter Boxed, Mini Crossword - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - kelimeh
