@@ -79,3 +79,14 @@ Docs/                             corpus notes and roadmap
 - **Built with:** C# / .NET + Unity 2022.3 LTS. Domain logic is engine-independent.
 - **Run tests (no Unity needed):** `dotnet run --project Tools/DomainTests/Kelimeh.DomainTests.csproj`. Open the Unity project via Unity Hub for the game UI.
 - **Change:** `Assets/_Project/Scripts/Domain` (pure logic), `Application` (use-cases). **Do NOT touch:** `Library/`, `Temp/`, `obj/`, `Logs/` (Unity-generated), golden-valued seeding tests.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
